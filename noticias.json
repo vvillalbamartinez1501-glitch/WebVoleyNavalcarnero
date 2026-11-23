@@ -501,5 +501,14 @@
         "archivo": "2026-11-14-noticia-Dfwm1mEEQ5Y.html",
         "imagen": "/imagenes/Dfwm1mEEQ5Y/1.png",
         "resumen": "Un fin de semana sencillamente impecable ha consolidado la trayectoria ascendente del protagonista, sellando ..."
+    },
+    {
+        "id": "DgCwHJ1Eem1",
+        "titulo": "Éxito Rotundo en la Cantera: ¡Un Club en Ascenso!",
+        "fecha": "21/11/2026",
+        "fecha_iso": "2026-11-21",
+        "archivo": "2026-11-21-noticia-DgCwHJ1Eem1.html",
+        "imagen": "/imagenes/DgCwHJ1Eem1/1.png",
+        "resumen": "Un fin de semana memorable para la cantera, que ha demostrado su poderío y promete un futuro brillante para e..."
     }
 ]
