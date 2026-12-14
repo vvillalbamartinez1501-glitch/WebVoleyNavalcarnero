@@ -537,5 +537,14 @@
         "archivo": "2026-12-10-noticia-DgmnyJRR0rv.html",
         "imagen": "/imagenes/DgmnyJRR0rv/1.png",
         "resumen": "El deporte y la solidaridad vuelven a darse la mano en una de las citas más esperadas del calendario navideño..."
+    },
+    {
+        "id": "Dg4ruXogA9M",
+        "titulo": "Jornada de crecimiento coral: ilusión, aprendizaje y destellos de futuro",
+        "fecha": "12/12/2026",
+        "fecha_iso": "2026-12-12",
+        "archivo": "2026-12-12-noticia-Dg4ruXogA9M.html",
+        "imagen": "/imagenes/Dg4ruXogA9M/1.png",
+        "resumen": "El fin de semana deja un balance sumamente positivo para la entidad, consolidando el trabajo de formación y r..."
     }
 ]
